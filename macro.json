@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-04 10:51 UTC",
-  "updated_at_kst": "2026-12-04 19:51 KST",
+  "updated_at_utc": "2026-12-05 03:12 UTC",
+  "updated_at_kst": "2026-12-05 12:12 KST",
   "indicators": [
     {
       "key": "us10y",
       "name": "미국 10년물 국채금리",
-      "value": "5.07%",
+      "value": "5.08%",
       "change": "+1bp",
       "direction": "up",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "stale": false
     },
     {
