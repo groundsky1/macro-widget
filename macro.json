@@ -1,23 +1,23 @@
 {
-  "updated_at_utc": "2026-12-08 07:20 UTC",
-  "updated_at_kst": "2026-12-08 16:20 KST",
+  "updated_at_utc": "2026-12-09 06:16 UTC",
+  "updated_at_kst": "2026-12-09 15:16 KST",
   "indicators": [
     {
       "key": "us10y",
       "name": "미국 10년물 국채금리",
       "value": "5.01%",
-      "change": "-7bp",
-      "direction": "down",
-      "as_of": "2026-12-04",
+      "change": "+0bp",
+      "direction": "flat",
+      "as_of": "2026-12-07",
       "stale": false
     },
     {
       "key": "usdkrw",
       "name": "원/달러 환율",
-      "value": "1,343.1원",
-      "change": "+0.71 (+0.05%)",
-      "direction": "up",
-      "as_of": "2026-11-23",
+      "value": "1,317.5원",
+      "change": "-2.05 (-0.16%)",
+      "direction": "down",
+      "as_of": "2026-12-04",
       "stale": false
     },
     {
