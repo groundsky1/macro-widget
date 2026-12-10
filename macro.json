@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-09 06:16 UTC",
-  "updated_at_kst": "2026-12-09 15:16 KST",
+  "updated_at_utc": "2026-12-10 10:03 UTC",
+  "updated_at_kst": "2026-12-10 19:03 KST",
   "indicators": [
     {
       "key": "us10y",
@@ -8,7 +8,7 @@
       "value": "5.01%",
       "change": "+0bp",
       "direction": "flat",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "stale": false
     },
     {
@@ -23,10 +23,10 @@
     {
       "key": "wti",
       "name": "WTI 국제유가",
-      "value": "$86.72",
-      "change": "+3.95 (+4.77%)",
+      "value": "$84.21",
+      "change": "+0.63 (+0.75%)",
       "direction": "up",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-08",
       "stale": false
     }
   ]
